@@ -1,0 +1,23 @@
+{
+  "name": "nodejspro",
+  "version": "1.0.0",
+  "description": "nodejs pro",
+  "keywords": [
+    "nodejs"
+  ],
+  "homepage": "https://github.com/lehainam8114-glitch/nodejs-pro#readme",
+  "bugs": {
+    "url": "https://github.com/lehainam8114-glitch/nodejs-pro/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lehainam8114-glitch/nodejs-pro.git"
+  },
+  "license": "ISC",
+  "author": "Nam",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
